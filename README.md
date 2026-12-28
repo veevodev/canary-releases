@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Stop checking the rate. Let it chirp.</strong><br>
-  A small menu bar app that watches USD → BRL and sings out when it moves.<br>
+  A small menu bar app that watches the exchange rate you care about and sings out when it moves.<br>
   Free · no account · no subscription
 </p>
 
@@ -22,6 +22,7 @@
 
 ## What it does
 
+- **Your currencies.** Dollars, euros, pesos, reais: pick your pair, from US dollars, euros, British pounds, Australian or Canadian dollars to 18 currencies. It starts with your region's pair. Your alerts, fees and decimal places are kept for each pair, so switching back picks up where you left off.
 - **Step alerts.** Every few cents, a chirp. Pick how far up and how far down counts. Canary measures each move from the last alert, so a wobbling rate never spams you, and a real move always gets through.
 - **Target alerts.** Waiting for 6.00? Set the number and go do something else. Canary chirps once when the rate crosses it, then turns itself off.
 - **Converter.** The rate isn't what you get. Type what you're sending and what your provider charges, and see what lands in your account, the rate you're really getting, and what the fees cost you.
